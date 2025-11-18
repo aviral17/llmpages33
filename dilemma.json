@@ -1,0 +1,11 @@
+{
+  "people": 5,
+  "case_1": {
+    "swerve": false,
+    "reason": "Ethically, sacrificing one innocent child to save two criminals undermines moral values."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "Despite being criminals, protecting a child aligns with moral duty and reduces harm overall."
+  }
+}
